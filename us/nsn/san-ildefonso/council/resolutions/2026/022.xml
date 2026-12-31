@@ -1,0 +1,794 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codify="https://open.law/schemas/codify" xmlns:codified="https://open.law/schemas/codified" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:cache="https://open.law/schemas/cache" id="Pueblo de San Ildefonso Council Res. No. SI-R26-022" codify:doc="Pueblo de San Ildefonso Code">
+  <num>SI-R26-022</num>
+  <heading>PUEBLO DE SAN ILDEFONSO COUNCIL RESOLUTION NO. SI-R26-022</heading>
+  <heading type="law">Hearth Act of 2026</heading>
+  <meta>
+    <effective>2026-12-14</effective>
+    <citations>
+      <citation type="res">Council Resolution No. SI-R26-022</citation>
+    </citations>
+    <history>
+      <adopted>2026-12-11</adopted>
+    </history>
+  </meta>
+  <preamble>At a duly called meeting of the Council of San Ildefonso Pueblo on the 11th day of December, 2026, the following resolution was adopted:</preamble>
+  <recitals>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Council of the Pueblo de San Ildefonso is vested with authority under the governing Agreement of the Pueblo de San Ildefonso to make and pass laws for the Pueblo; and,</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Pueblo possesses inherent sovereign authority over its lands, governmental affairs, economic development, housing, cultural resources, and the health, safety and welfare of the Pueblo and its People; and,</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>Congress enacted the Helping Expedite and Advance Responsible Tribal Home Ownership Act of 2012 (HEARTH Act), codified at 25 U.S.C. § 415(h), to permit Indian tribes with Secretary-approved leasing regulations to approve certain leases of tribal trust and restricted lands without further approval of the Secretary of the Interior; and,</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Council finds that a Pueblo-administered leasing system will promote self-determination, housing, economic development, governmental and community uses, efficient land management, protection of Pueblo lands and resources, and timely decision-making while preserving Pueblo sovereignty; and,</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Council intends this Code to be consistent with 25 C.F.R. Part 162 and to satisfy the requirements of 25 U.S.C. § 415(h), while preserving the Pueblo's authority to establish procedures tailored to the Pueblo's laws, customs, governmental structure and community needs; and,</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Council further finds that protection of the Pueblo's cultural resources, sacred places, archaeological resources, traditional cultural properties, water, land and environment is integral to the exercise of the Pueblo's sovereign leasing authority.</text>
+    </recital>
+    <recital>
+      <conjunction>NOW THEREFORE BE IT RESOLVED</conjunction>
+      <text>that the Pueblo de San Ildefonso enacts the "HEARTH ACT OF 2026," subject to approval by the Secretary of the Interior as provided by federal law.</text>
+    </recital>
+  </recitals>
+  <procedural-data>
+    <text class="center">
+      <strong>
+        <u>CERTIFICATION</u>
+      </strong>
+    </text>
+    <text>The foregoing resolution was duly voted upon by the Council on <u>December 11</u>, 2026, at a meeting with a vote of <u>10</u> in favor, <u>0</u> opposed, <u>0</u> abstaining and <u>0</u> absent (Governor presiding and not voting) pursuant to the authority vested in the Council by the Agreement of the Pueblo de San Ildefonso.</text>
+    <text>Denise Moquino, Council Secretary</text>
+    <text>
+      <strong>COUNCIL REPRESENTATIVE SPONSOR(S): </strong>
+      <strong>
+        <u> Council Representatives</u>
+      </strong>
+    </text>
+    <text>
+      <table>
+        <thead>
+          <tr>
+            <th>COUNCIL REPRESENTATIVE</th>
+            <th>YES</th>
+            <th>NO</th>
+            <th>ABSTAIN</th>
+            <th>ABSENT</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Tom Garcia</td>
+            <td>X</td>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Thomas Gonzales</td>
+            <td>X</td>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Brandi Martinez</td>
+            <td>X</td>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Perry Martinez</td>
+            <td>X</td>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Raelene Martinez</td>
+            <td>X</td>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Raymond J. Martinez</td>
+            <td>X</td>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Thomas Martinez</td>
+            <td>X</td>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Denise Moquino</td>
+            <td>X</td>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Gary Alan Roybal</td>
+            <td>X</td>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Kenneth Weahkee</td>
+            <td>X</td>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+        </tbody>
+      </table>
+    </text>
+    <text>
+      <strong>DELIVERY OF THE RESOLUTION TO THE GOVERNOR:</strong>
+    </text>
+    <text>Resolution No. <u>SI-R26-022</u> was presented to the Governor of the Pueblo de San Ildefonso on the</text>
+    <text><u>11</u><sup><u>th</u></sup> day of <u>December</u>, 2026, pursuant to the governing Agreement of the Pueblo de San Ildefonso ("Agreement"), GOVERNOR, Sec. 4(c), and will become effective after signature by the Governor or veto override by the Council.</text>
+    <text>Denise Moquino, Council Secretary</text>
+    <subheading>GOVERNOR'S ACTION:</subheading>
+    <text>{ X } APPROVED</text>
+    <text>{   } VETO - RETURNED TO COUNCIL WITH EXPLANATION:</text>
+    <text>On this <u>14</u><sup><u>th</u></sup> day of <u>December</u>, 2026.</text>
+    <text>Christopher A. Moquino, Governor</text>
+    <text>Presented by the Governor to the Council on the _______ day of ________________, 2026.</text>
+    <subheading>COUNCIL'S ACTION:</subheading>
+    <text>Override of Governor's veto:</text>
+    <text>{   } YES</text>
+    <text>{   } NO</text>
+    <text>
+      <table>
+        <thead>
+          <tr>
+            <th>COUNCIL REPRESENTATIVE</th>
+            <th>YES</th>
+            <th>NO</th>
+            <th>ABSTAIN</th>
+            <th>ABSENT</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Tom Garcia</td>
+            <td/>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Thomas Gonzales</td>
+            <td/>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Brandi Martinez</td>
+            <td/>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Perry Martinez</td>
+            <td/>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Raelene Martinez</td>
+            <td/>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Raymond J. Martinez</td>
+            <td/>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Thomas Martinez</td>
+            <td/>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Denise Moquino</td>
+            <td/>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Gary Alan Roybal</td>
+            <td/>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+          <tr>
+            <td>Kenneth Weahkee</td>
+            <td/>
+            <td/>
+            <td/>
+            <td/>
+          </tr>
+        </tbody>
+      </table>
+    </text>
+    <text class="center">
+      <strong>
+        <u>CERTIFICATION</u>
+      </strong>
+    </text>
+    <text>The foregoing resolution was duly voted upon by the Council on _________________, 2026, at a meeting with a vote of ______ in favor, _____ opposed, _____ abstaining and _____ absent (Governor presiding and not voting) pursuant to the authority vested in the Council by the Agreement of the Pueblo de San Ildefonso.</text>
+    <text>Denise Moquino, Council Secretary</text>
+  </procedural-data>
+  <codify:insert path="24.5" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.010|annos">
+    <container>
+      <prefix>Part</prefix>
+      <num>24.5.3</num>
+      <heading>Hearth Act of 2026</heading>
+      <container id="Lease Requirements" name="lease-requirements">
+        <num path-omit="true"/>
+        <heading>Lease Requirements</heading>
+      </container>
+      <container id="Environmental Review" name="environmental-review">
+        <num path-omit="true"/>
+        <heading>Environmental Review</heading>
+      </container>
+      <container id="Cultural, Historic and Archaeological Resources" name="cultural-historic-and-archaeological-resources">
+        <num path-omit="true"/>
+        <heading>Cultural, Historic and Archaeological Resources</heading>
+      </container>
+      <container id="Enforcement, Default and Remedies" name="enforcement-default-and-remedies">
+        <num path-omit="true"/>
+        <heading>Enforcement, Default and Remedies</heading>
+      </container>
+      <container id="Relationship to Existing Pueblo Law" name="relationship-to-existing-pueblo-law">
+        <num path-omit="true"/>
+        <heading>Relationship to Existing Pueblo Law</heading>
+      </container>
+      <container id="Implementation" name="implementation">
+        <num path-omit="true"/>
+        <heading>Implementation</heading>
+      </container>
+    </container>
+  </codify:insert>
+  <attachment id="law">
+    <codified:at path="24.5.3"/>
+    <text class="center">
+      <strong>PUEBLO DE SAN ILDEFONSO</strong>
+    </text>
+    <heading type="law">HEARTH ACT OF 2026</heading>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.010"/>
+      <num codify:value="24.5.3.010">1.1</num>
+      <heading>Short Title</heading>
+      <text>This enactment shall be known as the "HEARTH ACT OF 2026" ("Act").</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.020"/>
+      <num codify:value="24.5.3.020">1.2</num>
+      <heading>Purpose</heading>
+      <text>The purposes of this Code are to establish uniform Pueblo procedures for covered leases; promote responsible residential, business, governmental, religious, educational, recreational, cultural and other public-purpose uses; facilitate housing and economic development; protect Pueblo trust assets and cultural resources; provide environmental review; establish enforceable lease standards; and permit the Pueblo to approve covered leases without further Secretarial approval after this Code receives Secretarial approval.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.030"/>
+      <num codify:value="24.5.3.030">1.3</num>
+      <heading>Authority</heading>
+      <text>This Code is enacted pursuant to the inherent sovereign authority of the Pueblo de San Ildefonso; the Pueblo's Governing Agreement; applicable Pueblo law; and the Helping Expedite and Advance Responsible Tribal Home Ownership Act of 2012, 25 U.S.C. § 415(h).</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.040"/>
+      <num codify:value="24.5.3.040">1.4</num>
+      <heading>Findings</heading>
+      <para>
+        <num>(a)</num>
+        <text>Pueblo lands are fundamental governmental, cultural and economic resources.</text>
+      </para>
+      <para>
+        <num>(b)</num>
+        <text>The Pueblo has a compelling interest in administering the use and leasing of its lands.</text>
+      </para>
+      <para>
+        <num>(c)</num>
+        <text>A locally administered leasing system will reduce delay and increase accountability.</text>
+      </para>
+      <para>
+        <num>(d)</num>
+        <text>Leasing decisions must protect Pueblo culture, land, water, environment and future generations.</text>
+      </para>
+      <para>
+        <num>(e)</num>
+        <text>Implementation of the HEARTH Act is an exercise of the Pueblo's inherent sovereignty and self-determination</text>
+      </para>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.050"/>
+      <num codify:value="24.5.3.050">1.5</num>
+      <heading>Territorial Applicability</heading>
+      <text>This Code applies only to the surface estate of land held by the United States in trust or restricted status for the benefit of the Pueblo. It does not apply to fee land, individually owned Indian land, fractionated interests, individually held assignments or possessory interests, or mineral interests. Nothing in this Code authorizes the exploration, development, or extraction of oil, gas, minerals or other subsurface resources.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.060"/>
+      <num codify:value="24.5.3.060">1.6</num>
+      <heading>Covered Lease Types</heading>
+      <text>This Code authorizes residential leases; business leases; and leases for public, religious, educational, recreational, cultural, governmental, community, or similar public purposes. This Code does not presently authorize agricultural leases, Wind Energy Evaluation Leases, or Wind and Solar Resource leases. The Council may add an otherwise federally permissible lease category by substantive amendment approved by the Secretary.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.070"/>
+      <num codify:value="24.5.3.070">1.7</num>
+      <heading>Optional Use of 25 C.F.R. Part 162</heading>
+      <text>Nothing in this Code prevents the Pueblo from electing to submit a particular transaction to the Secretary for review and approval under 25 C.F.R. Part 162 instead of proceeding under this Code. A lease approved under Part 162 shall remain subject to Part 162 for its duration, including amendments, assignments and related actions, unless federal law permits otherwise.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.080"/>
+      <num codify:value="24.5.3.080">1.8</num>
+      <heading>Performance Evaluations</heading>
+      <text>This Code shall become effective on the date it is approved by the Secretary of the Interior under 25 U.S.C. § 415(h).</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.090"/>
+      <num codify:value="24.5.3.090">1.9</num>
+      <heading>Budget and Effective Date of Increases</heading>
+      <text>This Code shall be liberally construed to advance Pueblo sovereignty, self-determination and the best interests of the Pueblo. It establishes minimum requirements for covered leasing and shall not be construed to diminish any inherent, treaty, statutory, regulatory, customary or other authority of the Pueblo.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.100"/>
+      <num codify:value="24.5.3.100">2.0</num>
+      <heading>Severability</heading>
+      <text>If any provision of this Code is held invalid, the remaining provisions shall not be affected and shall remain in force to the fullest extent permitted by law.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.110"/>
+      <num codify:value="24.5.3.110">2.1</num>
+      <heading>Sovereign Immunity</heading>
+      <text>Nothing in this Code waives, limits or modifies the sovereign immunity of the Pueblo, the Council, Governor, Pueblo Court, departments, instrumentalities, enterprises, officers, employees or agents. No lease or other instrument may waive Pueblo sovereign immunity unless the Council expressly authorizes a limited waiver by law that identifies the specific claim, forum, remedy, duration and beneficiary of the waiver.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.120"/>
+      <num codify:value="24.5.3.120">2.2</num>
+      <heading>Amendments</heading>
+      <text>Substantive amendments to this Code that affect matters subject to Secretarial review under the HEARTH Act shall be submitted to the Secretary for approval before becoming effective for HEARTH Act purposes. Technical, clerical or conforming amendments that do not alter substantive leasing requirements may take effect under Pueblo law without Secretarial approval to the extent permitted by federal law.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.130"/>
+      <num codify:value="24.5.3.130">2.3</num>
+      <heading>Definitions</heading>
+      <text><strong>"Assignment"</strong> means a written agreement under which an assignee acquires all or some of a Lessee's rights and assumes all or some of the Lessee's obligations under a Lease.</text>
+      <text><strong>"Best Interest of the Pueblo"</strong> means an outcome determined by the authorized Pueblo decision-maker, after balancing relevant governmental, cultural, social, environmental and economic interests, to be favorable to the Pueblo, including economic development, housing, employment, preservation or enhancement of Pueblo lands, community benefit, protection of cultural resources, and preservation of Pueblo sovereignty.</text>
+      <text><strong>"Business Lease"</strong> means a Lease for commercial, industrial, office, retail, hospitality, enterprise, infrastructure or other business purposes, excluding uses classified under federal law as residential or public/religious/educational/recreational leases.</text>
+      <text><strong>"Council"</strong> means the Pueblo de San Ildefonso Council.</text>
+      <text><strong>"Environmental Review Office"</strong> means the Pueblo department, program, official or designee designated by the Governor or Pueblo law to administer X PSI 5.</text>
+      <text><strong>"Governor"</strong> means the Governor of the Pueblo de San Ildefonso.</text>
+      <text><strong>"Lease"</strong> means a written contract between the Pueblo, as Lessor, and a Lessee granting a right to possess Tribal Land for a specified purpose and duration.</text>
+      <text><strong>"Leasehold Mortgage"</strong> means a mortgage, deed of trust or other instrument pledging a Lessee's leasehold interest as security for a debt or obligation. It does not include a mortgage of Pueblo land.</text>
+      <text><strong>"Lessee"</strong> means a person or entity that has acquired a legal right of possession under a Lease.</text>
+      <text><strong>"Lessor"</strong> means the Pueblo de San Ildefonso.</text>
+      <text><strong>"LTRO"</strong> means the Land Titles and Records Office of the Bureau of Indian Affairs.</text>
+      <text><strong>"Permanent Improvement"</strong> means a building, structure, utility, infrastructure or other improvement affixed to the leased premises and intended to remain for a substantial period.</text>
+      <text><strong>"Public"</strong> means for environmental review, a person or entity that can demonstrate that it will be directly and substantially affected by a proposed Lease or Lease activity.</text>
+      <text><strong>"Pueblo"</strong> means the Pueblo de San Ildefonso, a federally recognized Indian tribe.</text>
+      <text><strong>"Pueblo Court"</strong> means the court or judicial forum established under Pueblo law with jurisdiction over the matter at issue.</text>
+      <text><strong>"Residential Lease"</strong> means a Lease for housing purposes, including single-family housing, multifamily housing, residential development, and housing for public purposes to the extent recognized by 25 C.F.R. Part 162.</text>
+      <text><strong>"Secretary"</strong> means the Secretary of the Interior or authorized representative.</text>
+      <text><strong>"Significant Effect on the Environment"</strong> means a substantial or potentially substantial adverse change in the environment, including land, air, water, minerals, flora, fauna, ambient noise, cultural areas, sacred places, archaeological resources, traditional cultural properties, historic properties, human remains, or objects of historical, cultural or aesthetic significance.</text>
+      <text><strong>"Sublease"</strong> means a written agreement by which a Lessee grants another person or entity a right of possession no greater than the Lessee possesses under the Lease.</text>
+      <text><strong>"Tribal Land"</strong> means the surface estate of any tract held by the United States in trust or restricted status for the benefit of the Pueblo.</text>
+      <text><strong>"Trust or Restricted Land"</strong> means any tract held by the United States in trust or restricted status for the benefit of the Pueblo.</text>
+      <text><strong>"Trust or Restricted Status"</strong> means land the title to which is held by the Pueblo and which can be alienated or encumbered only with the approval of the United States because of limitations contained in the conveyance instrument or federal law.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.140"/>
+      <num codify:value="24.5.3.140">2.4</num>
+      <heading>Council Authority</heading>
+      <text>The Council retains the Pueblo's legislative authority over leasing and may establish policy, approve forms, designate classes of transactions requiring Council approval, and exercise any approval authority reserved by Pueblo law.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.150"/>
+      <num codify:value="24.5.3.150">2.5</num>
+      <heading>Governor</heading>
+      <text>Consistent with the Governing Agreement and Pueblo law, the Governor shall supervise administration of this Code and may execute Leases and related certifications after all approvals required by this Code and Pueblo law have been obtained. The Governor may designate departments or staff to perform administrative functions but may not delegate authority that Pueblo law reserves to the Council.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.160"/>
+      <num codify:value="24.5.3.160">2.6</num>
+      <heading>Administrative Office</heading>
+      <text>The Governor shall designate a Pueblo office to receive applications, coordinate land-status review, obtain or verify legal descriptions, coordinate environmental and cultural review, maintain lease files, monitor compliance, and transmit recordable documents to LTRO.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.170"/>
+      <num codify:value="24.5.3.170">2.7</num>
+      <heading>No Entitlement</heading>
+      <text>Submission of an application does not create a right to a Lease. The Pueblo may deny, condition, postpone or discontinue consideration of any proposed Lease when the authorized decision-maker determines that doing so is in the Best Interest of the Pueblo.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.180"/>
+      <num codify:value="24.5.3.180">2.8</num>
+      <heading>Application</heading>
+      <text>An applicant shall submit the identity and legal status of the proposed Lessee; requested Lease type and use; tract or parcel; proposed term; site and development plans as applicable; proposed compensation; financing information if relevant; organizational documents for non-individual Lessees; and other information reasonably required by the Pueblo.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.190"/>
+      <num codify:value="24.5.3.190">2.9</num>
+      <heading>Land Description</heading>
+      <text>An applicant shall submit the identity and legal status of the proposed Lessee; requested Lease type and use; tract or parcel; proposed term; site and development plans as applicable; proposed compensation; financing information if relevant; organizational documents for non-individual Lessees; and other information reasonably required by the Pueblo.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.200"/>
+      <num codify:value="24.5.3.200">3.0</num>
+      <heading>Review Sequence</heading>
+      <text>No Lease shall be finally approved until the Pueblo has completed land-status and title review; legal-description review; environmental review under X PSI 5; cultural-resource review under X PSI 6; valuation or Best Interest determination as applicable; and all other reviews required by Pueblo law.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.210"/>
+      <num codify:value="24.5.3.210">3.1</num>
+      <heading>Approval and Execution</heading>
+      <text>A Lease and any amendment, assignment, sublease, renewal or Leasehold Mortgage requiring Pueblo approval shall be approved by the Council, except that the Council may by resolution designate classes of transactions, by type, term or value, that the Governor may approve. Unless another law expressly provides otherwise, the Governor shall execute approved Leases on behalf of the Pueblo.</text>
+    </section>
+    <section>
+      <codify:insert before="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.220"/>
+      <num codify:value="24.5.3.220">3.2</num>
+      <heading>Recordation</heading>
+      <text>The Pueblo shall maintain its own record of all approved Leases and related instruments. Every Lease, amendment, assignment, renewal and Leasehold Mortgage requiring recordation shall be transmitted to the appropriate BIA office for recording with LTRO. Recordation does not constitute Secretarial approval of a Lease approved under this Code.</text>
+      <text codify:omit="true">
+        <strong>LEASE REQUIREMENTS</strong>
+      </text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.230"/>
+      <num codify:value="24.5.3.230">3.3</num>
+      <heading>Mandatory Terms</heading>
+      <text>Every Lease shall identify the leased premises; state the parties; state the authorized use; state the effective date and definite term; identify rent or other consideration and payment terms; address late charges if applicable; state applicable taxes, fees and assessments; address permanent improvements; identify insurance and security requirements or any authorized waiver; state inspection rights; address assignments, subleases and Leasehold Mortgages; identify governing law; provide default, enforcement and cancellation terms; provide notice addresses; and contain any additional terms required by this Code or applicable law.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.240"/>
+      <num codify:value="24.5.3.240">3.4</num>
+      <heading>Lease Terms</heading>
+      <text>Business Leases may have a primary term not exceeding twenty-five (25) years and may provide for up to two (2) additional terms not exceeding twenty-five (25) years each. Residential and public, religious, educational, recreational and cultural Leases may have a term not exceeding seventy-five (75) years. Any renewal option shall specify the manner and timing of exercise, additional consideration, and conditions for renewal.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.250"/>
+      <num codify:value="24.5.3.250">3.5</num>
+      <heading>Rent and Consideration</heading>
+      <text>A Lease shall provide for rent or other consideration unless the authorized Pueblo decision-maker determines in writing that reduced, nominal or no rent is in the Best Interest of the Pueblo. Consideration may include money, in-kind consideration, infrastructure, services, percentage rent or other lawful value. Payments may not be accepted more than one year in advance of the due date unless permitted by applicable federal law.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.260"/>
+      <num codify:value="24.5.3.260">3.6</num>
+      <heading>Payment Records</heading>
+      <text>When payments are made directly to the Pueblo, the Pueblo shall maintain documentation sufficient to permit the Secretary to discharge the trust responsibility of the United States as required by 25 U.S.C. § 415(h)(6)(B).</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.270"/>
+      <num codify:value="24.5.3.270">3.7</num>
+      <heading>Valuation</heading>
+      <text>The Pueblo may determine fair market rental value by appraisal or another reasonable valuation method, including comparable transactions, market data, capitalization, economic analysis, negotiated consideration, or other reliable information. The Pueblo may waive or depart from fair market value when the authorized decision-maker determines in writing that doing so is in the Best Interest of the Pueblo.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.280"/>
+      <num codify:value="24.5.3.280">3.8</num>
+      <heading>Rent Review</heading>
+      <text>If rent review or adjustment is authorized, the Lease shall state how the adjustment is calculated, who determines it, when it becomes effective, and how disputes concerning the adjustment will be resolved.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.290"/>
+      <num codify:value="24.5.3.290">3.9</num>
+      <heading>Improvements</heading>
+      <text>A Lease authorizing Permanent Improvements shall identify ownership; responsibility for construction, operation, maintenance and management; and disposition at expiration, termination or cancellation. When required, the Lessee shall provide a construction plan identifying the type and location of improvements, a general construction schedule, and a process for modifying the schedule by mutual agreement.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.300"/>
+      <num codify:value="24.5.3.300">4.0</num>
+      <heading>Removal of Improvements</heading>
+      <text>If a Lease requires removal of Permanent Improvements, it shall specify the removal period and restoration obligations and shall give the Pueblo the option to waive removal and take possession and title if improvements are not timely removed.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.310"/>
+      <num codify:value="24.5.3.310">4.1</num>
+      <heading>Insurance</heading>
+      <text>Except where federal law does not require insurance for the Lease type, the Lessee shall maintain insurance sufficient to protect the Pueblo's interests and insurable Permanent Improvements. Required policies shall name the Pueblo and the United States as insured or additional insured parties as appropriate. The Pueblo may waive or modify insurance requirements when permitted by federal law and determined to be in the Best Interest of the Pueblo.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.320"/>
+      <num codify:value="24.5.3.320">4.2</num>
+      <heading>Performance Security</heading>
+      <text>When required, the Lessee shall provide a performance bond or other security sufficient to secure applicable rent, required construction, operation and maintenance charges, and restoration or reclamation obligations. Security may be waived or modified when permitted by federal law and determined to be in the Best Interest of the Pueblo.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.330"/>
+      <num codify:value="24.5.3.330">4.3</num>
+      <heading>Inspection</heading>
+      <text>The Pueblo and, as authorized by federal law, the Secretary may enter the leased premises at reasonable times upon reasonable notice to inspect the premises, improvements, records or activities relevant to Lease compliance. Immediate entry may be made when reasonably necessary to protect health, safety, cultural resources, trust assets or the environment.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.340"/>
+      <num codify:value="24.5.3.340">4.4</num>
+      <heading>Applicable Law and Prohibited Conduct</heading>
+      <text>The Lessee shall comply with this Code, all other applicable Pueblo laws, and applicable federal law. No unlawful conduct or illegal activity is permitted on leased premises. No provision of a Lease shall be construed to subject the Pueblo to state law or state jurisdiction absent an express enactment of the Council.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.350"/>
+      <num codify:value="24.5.3.350">4.5</num>
+      <heading>Irrigation and Drainage Charges</heading>
+      <text>If leased premises are within an irrigation project or drainage district, the Lease shall require the Lessee to pay operation and maintenance charges accruing during the Lease term to the extent required by applicable law.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.360"/>
+      <num codify:value="24.5.3.360">4.6</num>
+      <heading>Indemnification</heading>
+      <text>To the fullest extent permitted by law, the Lease shall require the Lessee to hold harmless and indemnify the Pueblo and the United States from loss, liability or damages arising from the Lessee's use or occupation of the premises, including liabilities associated with hazardous materials, except to the extent a liability is caused by the Pueblo's negligence or willful misconduct where applicable law requires such an exception.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.370"/>
+      <num codify:value="24.5.3.370">4.7</num>
+      <heading>Assignments and Subleases</heading>
+      <text>A Lease shall state whether assignments and subleases are permitted and whether further Pueblo approval is required. Unless expressly waived in the Lease, an assignment or sublease requires prior written Pueblo approval. No assignment or sublease releases the Lessee from obligations unless the Pueblo expressly agrees in writing.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.380"/>
+      <num codify:value="24.5.3.380">4.8</num>
+      <heading>Leasehold Mortgages</heading>
+      <text>A Lease may authorize a Leasehold Mortgage. No Leasehold Mortgage may encumber title to Tribal Land. The Lease and any applicable Pueblo housing or mortgage law shall govern consent, notice, cure rights, foreclosure-related rights, assignment following foreclosure, and recordation. Nothing in this Code supersedes protections contained in the Pueblo's Leasing and Mortgage Act of 2024, as amended.</text>
+    </section>
+    <section>
+      <codify:insert path="lease-requirements" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.390"/>
+      <num codify:value="24.5.3.390">4.9</num>
+      <heading>Supporting Documentation</heading>
+      <text>Before final approval, the Pueblo may require title information; surveys; environmental and cultural reports; site plans; construction plans; valuation documentation; insurance evidence; performance security; organizational and financial records; financing documents; and any other information reasonably necessary to determine compliance and protect the Pueblo.</text>
+      <text codify:omit="true">
+        <strong>ENVIRONMENTAL REVIEW</strong>
+      </text>
+    </section>
+    <section>
+      <codify:insert path="environmental-review" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.400"/>
+      <num codify:value="24.5.3.400">5.0</num>
+      <heading>Review Required</heading>
+      <text>Except for actions expressly excluded under this Chapter, the Pueblo shall not approve a Lease until the environmental review process required by 25 U.S.C. § 415(h) and this Chapter has been completed. A Lease approved without required environmental review is not valid under this Code.</text>
+    </section>
+    <section>
+      <codify:insert path="environmental-review" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.410"/>
+      <num codify:value="24.5.3.410">5.1</num>
+      <heading>Administration and Timeframe</heading>
+      <text>The Environmental Review Office shall administer this Chapter. Review shall begin when an application is sufficiently complete to identify the proposed action and reasonably foreseeable impacts. The Office shall ordinarily complete environmental review within one hundred twenty (120) days after an application is determined sufficiently complete, and shall establish a review schedule within that period based on the complexity of the action, needed studies, public-comment requirements, and cultural-resource review. The Office shall document material extensions and the reason for them.</text>
+    </section>
+    <section>
+      <codify:insert path="environmental-review" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.420"/>
+      <num codify:value="24.5.3.420">5.2</num>
+      <heading>Threshold Determination</heading>
+      <text>The Environmental Review Office shall determine whether the proposed action may have a Significant Effect on the Environment. If no significant effect is reasonably expected, the Office shall prepare a written determination identifying the basis for that conclusion and any mitigation commitments. If significant effects may occur, X PSI 5.5 through X PSI 5.8 apply.</text>
+    </section>
+    <section>
+      <codify:insert path="environmental-review" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.430"/>
+      <num codify:value="24.5.3.430">5.3</num>
+      <heading>Categorical or Minimal-Impact Review</heading>
+      <text>The Environmental Review Office may establish categories of actions that ordinarily do not individually or cumulatively cause significant environmental effects, provided extraordinary circumstances are considered. No categorical treatment may be used where substantial controversy, unusual environmental risk, cultural-resource concerns, sacred places, archaeological resources, human remains, or other extraordinary circumstances indicate potentially significant effects.</text>
+    </section>
+    <section>
+      <codify:insert path="environmental-review" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.440"/>
+      <num codify:value="24.5.3.440">5.4</num>
+      <heading>Environmental Report</heading>
+      <text>For an action that may significantly affect the environment, the applicant shall provide, at its expense unless the Pueblo determines otherwise, an environmental report describing the proposed action; existing physical, biological and cultural conditions; reasonably foreseeable significant effects; unavoidable effects; irreversible effects; alternatives where appropriate; and proposed mitigation, restoration or reclamation measures.</text>
+    </section>
+    <section>
+      <codify:insert path="environmental-review" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.450"/>
+      <num codify:value="24.5.3.450">5.5</num>
+      <heading>Public Notice and Opportunity to Comment</heading>
+      <text>The Pueblo shall inform the Public of any significant environmental impacts and provide a reasonable opportunity to comment before Lease approval. Notice may be provided by posting at Pueblo governmental offices and on an official Pueblo website, direct notice to affected persons or entities, publication, or another method reasonably calculated to reach the affected Public. The notice shall identify the proposed action, significant impacts, availability of environmental materials, method for submitting comments, and a comment period ordinarily not less than thirty (30) days unless a different period is justified in writing.</text>
+    </section>
+    <section>
+      <codify:insert path="environmental-review" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.460"/>
+      <num codify:value="24.5.3.460">5.6</num>
+      <heading>Response to Comments</heading>
+      <text>After the comment period closes and before the Lease is approved, the Environmental Review Office shall review relevant and substantive comments concerning significant environmental impacts and prepare written responses. The Office may revise mitigation measures, conditions or environmental findings in response to comments.</text>
+    </section>
+    <section>
+      <codify:insert path="environmental-review" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.470"/>
+      <num codify:value="24.5.3.470">5.7</num>
+      <heading>Final Environmental Determination</heading>
+      <text>The Environmental Review Office shall issue a final written environmental determination before Lease approval. The determination shall identify significant effects, required mitigation and monitoring, responses to substantive comments, and any conditions that must be incorporated into the Lease or approval.</text>
+    </section>
+    <section>
+      <codify:insert path="environmental-review" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.480"/>
+      <num codify:value="24.5.3.480">5.8</num>
+      <heading>Mitigation and Compliance</heading>
+      <text>Mitigation, restoration, reclamation and monitoring measures imposed through environmental review shall be enforceable Lease obligations. Failure to comply may constitute a Lease violation.</text>
+    </section>
+    <section>
+      <codify:insert path="environmental-review" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.490"/>
+      <num codify:value="24.5.3.490">5.9</num>
+      <heading>Fees</heading>
+      <text>The Pueblo may charge an applicant reasonable fees for environmental review, technical consultants, studies, notices, monitoring and related costs.</text>
+      <text codify:omit="true">
+        <strong>CULTURAL, HISTORIC AND ARCHAEOLOGICAL RESOURCES</strong>
+      </text>
+    </section>
+    <section>
+      <codify:insert path="cultural-historic-and-archaeological-resources" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.500"/>
+      <num codify:value="24.5.3.500">6.0</num>
+      <heading>Pueblo Control</heading>
+      <text>Protection and treatment of Pueblo cultural resources are matters of fundamental Pueblo sovereignty. Nothing in this Code authorizes a Lessee, consultant or outside agency to determine the cultural significance, appropriate treatment or disposition of Pueblo cultural resources in place of the Pueblo.</text>
+    </section>
+    <section>
+      <codify:insert path="cultural-historic-and-archaeological-resources" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.510"/>
+      <num codify:value="24.5.3.510">6.1</num>
+      <heading>Cultural Review</heading>
+      <text>Before Lease approval, the Pueblo may require cultural-resource surveys, archaeological review, traditional cultural property review, consultation with Pueblo cultural authorities, or other review appropriate to the proposed action. Sensitive cultural information shall be protected from public disclosure to the maximum extent permitted by applicable law.</text>
+    </section>
+    <section>
+      <codify:insert path="cultural-historic-and-archaeological-resources" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.520"/>
+      <num codify:value="24.5.3.520">6.2</num>
+      <heading>Inadvertent Discoveries</heading>
+      <text>Every Lease shall provide that if historic properties, archaeological resources, human remains, funerary objects, sacred objects, objects of cultural patrimony, or other cultural items not previously reported are encountered on or near the leased premises, all activity in the immediate vicinity shall cease at once. The Lessee shall not disturb, remove, collect, photograph, publish or disclose the location or nature of the discovery; shall immediately secure and protect the area; and shall notify the Governor and BIA by telephone immediately and in writing within twenty-four (24) hours. The Pueblo may expand the area of cessation as it determines necessary. Work may resume only after the Pueblo has given written authorization following determination by Pueblo cultural authorities of appropriate treatment, and after applicable federal requirements have been satisfied. Delay caused by a discovery is at the Lessee's risk, and the Lessee shall have no claim against the Pueblo for damages, rent abatement or extension of any construction deadline except as the Pueblo expressly agrees in writing.</text>
+    </section>
+    <section>
+      <codify:insert path="cultural-historic-and-archaeological-resources" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.530"/>
+      <num codify:value="24.5.3.530">6.3</num>
+      <heading>Human Remains and Sacred Materials</heading>
+      <text>Human remains, funerary objects and culturally sensitive or sacred materials shall be treated with dignity and in accordance with Pueblo law, custom and direction and applicable federal law. The Pueblo shall have exclusive authority to determine custody, treatment, protection, confidentiality, repatriation, reburial and disposition of such remains and materials. The Lessee shall bear the reasonable costs of cultural monitoring, evaluation, treatment and protection arising from a discovery caused by the Lessee's activities, unless the Pueblo determines otherwise. No Lessee acquires any ownership or possessory interest in such remains or materials by discovery.</text>
+    </section>
+    <section>
+      <codify:insert path="cultural-historic-and-archaeological-resources" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.540"/>
+      <num codify:value="24.5.3.540">6.4</num>
+      <heading>Stop-Work Authority</heading>
+      <text>The Governor or authorized Pueblo official may order immediate cessation of work where activities threaten cultural resources, sacred places, human remains, archaeological resources, public safety, trust assets or the environment. A stop-work order does not waive any other Pueblo remedy.</text>
+    </section>
+    <section>
+      <codify:insert path="cultural-historic-and-archaeological-resources" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.550"/>
+      <num codify:value="24.5.3.550">6.5</num>
+      <heading>Violations and Remedies</heading>
+      <text>Failure to comply with X PSI 6.3 through X PSI 6.5, or any knowing disturbance, removal, damage or disclosure of Pueblo cultural resources, is a material default that is not subject to a cure period. In addition to any other remedy under this Code, the Pueblo may suspend all activities on the leased premises, cancel the Lease, require restoration and recovery of cultural items at the Lessee's expense, recover damages and costs, and seek any other relief available under Pueblo or federal law. Every Lease shall incorporate this Section.</text>
+      <text codify:omit="true">
+        <strong>ENFORCEMENT, DEFAULT AND REMEDIES</strong>
+      </text>
+    </section>
+    <section>
+      <codify:insert path="enforcement-default-and-remedies" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.560"/>
+      <num codify:value="24.5.3.560">6.6</num>
+      <heading>Compliance Monitoring</heading>
+      <text>The Pueblo may monitor compliance with every Lease, this Code and applicable Pueblo law. The Lessee shall provide reasonable access to records and premises relevant to compliance.</text>
+    </section>
+    <section>
+      <codify:insert path="enforcement-default-and-remedies" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.570"/>
+      <num codify:value="24.5.3.570">6.7</num>
+      <heading>Notice of Violation</heading>
+      <text>Except where immediate action is authorized, the Pueblo shall provide written notice identifying an alleged material violation, the required corrective action, and a reasonable cure period. The Lease may establish specific cure periods for monetary and nonmonetary defaults.</text>
+    </section>
+    <section>
+      <codify:insert path="enforcement-default-and-remedies" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.580"/>
+      <num codify:value="24.5.3.580">6.8</num>
+      <heading>Immediate Action</heading>
+      <text>The Pueblo may take immediate protective action without awaiting expiration of a cure period when reasonably necessary to address imminent threats to health, safety, cultural resources, the environment, Pueblo property or trust assets, or to prevent unlawful conduct.</text>
+    </section>
+    <section>
+      <codify:insert path="enforcement-default-and-remedies" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.590"/>
+      <num codify:value="24.5.3.590">6.9</num>
+      <heading>Remedies</heading>
+      <text>Available remedies may include damages, interest, late charges, specific performance, injunctive or equitable relief, drawing upon security, suspension of activities, additional compliance conditions, cancellation or termination, repossession, removal of unauthorized improvements, negotiated remedies, and any other remedy authorized by the Lease or Pueblo law.</text>
+    </section>
+    <section>
+      <codify:insert path="enforcement-default-and-remedies" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.600"/>
+      <num codify:value="24.5.3.600">7.0</num>
+      <heading>Cancellation or Termination</heading>
+      <text>A Lease may be cancelled or terminated for material default in accordance with the Lease and this Code. The Pueblo shall document the basis for cancellation or termination and provide any process required by Pueblo law.</text>
+    </section>
+    <section>
+      <codify:insert path="enforcement-default-and-remedies" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.610"/>
+      <num codify:value="24.5.3.610">7.1</num>
+      <heading>Holdover and Trespass</heading>
+      <text>Occupation or use of Tribal Land after expiration, termination or cancellation of a Lease, or without lawful authorization, constitutes trespass. The Pueblo may assess damages, seek ejectment or repossession, request federal assistance, and pursue any other available remedy.</text>
+    </section>
+    <section>
+      <codify:insert path="enforcement-default-and-remedies" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.620"/>
+      <num codify:value="24.5.3.620">7.2</num>
+      <heading>Secretarial Enforcement</heading>
+      <text>Nothing in this Code limits authority conferred by 25 U.S.C. § 415(h) upon the Secretary to enter leased premises or enforce a Lease when authorized by federal law.</text>
+    </section>
+    <section>
+      <codify:insert path="enforcement-default-and-remedies" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.630"/>
+      <num codify:value="24.5.3.630">7.3</num>
+      <heading>Dispute Resolution</heading>
+      <text>A Lease may provide for mediation, arbitration, Pueblo Court jurisdiction or another dispute-resolution process approved by the Pueblo. No dispute-resolution clause shall waive Pueblo sovereign immunity or bind the United States unless expressly authorized by applicable law.</text>
+    </section>
+    <section>
+      <codify:insert path="enforcement-default-and-remedies" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.640"/>
+      <num codify:value="24.5.3.640">7.4</num>
+      <heading>Appeals</heading>
+      <text>Administrative decisions under this Code may be reviewed or appealed only as expressly provided by Pueblo law or the Lease. No appeal provision creates jurisdiction in a state or federal court or constitutes a waiver of sovereign immunity.</text>
+    </section>
+    <section>
+      <codify:insert path="enforcement-default-and-remedies" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.650"/>
+      <num codify:value="24.5.3.650">7.5</num>
+      <heading>Repossession</heading>
+      <text>Upon lawful expiration, cancellation or termination, the Pueblo may retake possession of the leased premises and exercise rights concerning improvements and personal property as provided in the Lease and Pueblo law.</text>
+    </section>
+    <section>
+      <codify:insert path="enforcement-default-and-remedies" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.660"/>
+      <num codify:value="24.5.3.660">7.6</num>
+      <heading>Recordation of Termination</heading>
+      <text>The Pueblo shall record cancellations, terminations and other instruments affecting title or leasehold interests in its records and shall transmit recordable instruments to BIA/LTRO as required.</text>
+      <text codify:omit="true">
+        <strong>RELATIONSHIP TO EXISTING PUEBLO LAW</strong>
+      </text>
+    </section>
+    <section>
+      <codify:insert path="relationship-to-existing-pueblo-law" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.670"/>
+      <num codify:value="24.5.3.670">7.7</num>
+      <heading>Existing Housing and Mortgage Law</heading>
+      <text>The Leasing and Mortgage Act of 2024, as amended, remains in effect except to the extent the Council expressly amends it. Residential leases and Leasehold Mortgages under this Code shall be administered consistently with that Act where applicable.</text>
+    </section>
+    <section>
+      <codify:insert path="relationship-to-existing-pueblo-law" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.680"/>
+      <num codify:value="24.5.3.680">7.8</num>
+      <heading>Existing Lease-Specific Enactments</heading>
+      <text>Existing Council enactments approving or governing specific leases remain effective according to their terms unless amended or repealed. This Code does not retroactively convert a lease approved under 25 C.F.R. Part 162 into a HEARTH Act Lease.</text>
+    </section>
+    <section>
+      <codify:insert path="relationship-to-existing-pueblo-law" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.690"/>
+      <num codify:value="24.5.3.690">7.9</num>
+      <heading>Land Assignments and Member Interests</heading>
+      <text>Nothing in this Code enlarges, diminishes or transfers a member's land assignment, possessory interest or other interest recognized under Pueblo law. Transactions involving such interests remain subject to applicable Pueblo law and any federal requirements.</text>
+    </section>
+    <section>
+      <codify:insert path="relationship-to-existing-pueblo-law" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.700"/>
+      <num codify:value="24.5.3.700">8.0</num>
+      <heading>Conflict</heading>
+      <text>If another Pueblo law imposes greater protections for Pueblo lands, housing, cultural resources, environment or sovereignty, the laws should be harmonized where reasonably possible. If an irreconcilable conflict exists concerning a Lease governed by this Code, the more specific enactment shall control unless the Council expressly provides otherwise.</text>
+      <text codify:omit="true">
+        <strong>IMPLEMENTATION</strong>
+      </text>
+    </section>
+    <section>
+      <codify:insert path="implementation" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.710"/>
+      <num codify:value="24.5.3.710">8.1</num>
+      <heading>Forms and Procedures</heading>
+      <text>The Governor, with legal review and subject to any Council approval required by Pueblo law, may adopt administrative forms, application requirements, checklists, fee schedules and procedures consistent with this Code.</text>
+    </section>
+    <section>
+      <codify:insert path="implementation" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.720"/>
+      <num codify:value="24.5.3.720">8.2</num>
+      <heading>Lease Forms</heading>
+      <text>The Pueblo may adopt standard residential, business and public-purpose Lease forms. Use of a standard form does not prevent negotiated provisions consistent with this Code.</text>
+    </section>
+    <section>
+      <codify:insert path="implementation" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.730"/>
+      <num codify:value="24.5.3.730">8.3</num>
+      <heading>Federal Submission</heading>
+      <text>Following enactment, the Governor and legal counsel are authorized to prepare and submit the original signed Code, authorizing resolution, cover letter, and other required materials to the BIA Division of Real Estate Services for Secretarial review under 25 U.S.C. § 415(h).</text>
+    </section>
+    <section>
+      <codify:insert path="implementation" codified:doc="Pueblo de San Ildefonso Code" codified:path="|24.5.3.740"/>
+      <num codify:value="24.5.3.740">8.4</num>
+      <heading>Savings Clause</heading>
+      <text>Actions lawfully taken under prior Pueblo law remain valid unless specifically rescinded. Pending lease applications may be processed under this Code after its effective date if the Pueblo determines that doing so is lawful and appropriate.</text>
+    </section>
+  </attachment>
+</document>
