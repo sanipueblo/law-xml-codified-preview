@@ -313,23 +313,23 @@
         <num>(b)</num>
         <text>The following ratings, evaluation scores, and maximum increases shall apply:</text>
         <para>
-          <num>1.</num>
+          <num codify:value="(1)">1.</num>
           <text>Outstanding (4.50-5.00): up to seven percent (7%).</text>
         </para>
         <para>
-          <num>2.</num>
+          <num codify:value="(2)">2.</num>
           <text>Exceeds Expectations (3.75-4.49): up to four percent (4%).</text>
         </para>
         <para>
-          <num>3.</num>
+          <num codify:value="(3)">3.</num>
           <text>Meets Expectations (3.00-3.74): up to two percent (2%).</text>
         </para>
         <para>
-          <num>4.</num>
+          <num codify:value="(4)">4.</num>
           <text>Needs Improvement (2.00-2.99): no merit increase.</text>
         </para>
         <para>
-          <num>5.</num>
+          <num codify:value="(5)">5.</num>
           <text>Unsatisfactory (below 2.00): no merit increase.</text>
         </para>
       </para>
